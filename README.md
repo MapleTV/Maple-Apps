@@ -7,11 +7,14 @@
 | 应用 | Android 最低版本 | 安装包 | 对应源码 |
 | --- | --- | --- | --- |
 | Maple Store · 应用商店 | 11 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleStore.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleStore-source.zip) |
+| Maple Keys · 输入法 | 8.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleKeys.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleKeys-source.zip) |
 | Maple Bro · 浏览器 | 7.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleBro.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleBro-source.zip) |
 | Maple Files · 文件管理器 | 11 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleFiles.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleFiles-source.zip) |
 | Maple Cast · 投屏 | 6.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleCast.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleCast-source.zip) |
 | Maple Player · 视频播放器 | 7.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MaplePlayer.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MaplePlayer-source.zip) |
 | Maple Live · 电视直播 | 8.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleLive.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleLive-source.zip) |
+
+Maple Keys 支持离线拼音和手机扫码。旧版商店请先升级到 1.4.3 或以上。初次使用请在系统设置中启用 Maple Keys 并选为默认输入法。只在可信局域网内扫码，避免发送敏感信息。
 
 投屏和视频播放器含 armeabi-v7a 原生库，需要设备支持 32 位 ARM。无线投屏能力、解码格式、节目单和第三方服务可用性视设备及网络而定。请仅使用你有权访问的内容。
 
@@ -23,4 +26,5 @@
 - Maple Cast 基于 [MiracastReceiver v1.2.21](https://github.com/weekdayjast/MiracastReceiver/tree/v1.2.21)。AirPlay 组件的源码见 [android-airplay-server v0.0.36](https://github.com/jqssun/android-airplay-server/tree/v0.0.36) 和 [UxPlay](https://github.com/FDH2/UxPlay/tree/df67c212a433cf6dda3676dd40c097900d24e645)，改动及构建说明见源码中的 NOTICE.md 和补丁目录。
 - Maple Player 基于 [Just (Video) Player v0.220](https://github.com/moneytoo/Player/tree/v0.220)，解码库构建说明在源码的 app/libs 目录。
 - Maple Live 含改编自 [mytv-android](https://github.com/mytv-android/mytv-android/tree/49f4232e961f316240721b34180ce2906017c571) 的代码，按 GNU AGPL v3 发布。台标出处见该应用源码说明。
+- Maple Keys 参考 [TVKeyboard](https://github.com/Leisurelybear/TVKeyboard) 的操作流程，采用 ZXing Core 生成二维码，使用 jieba 词频与 pypinyin 生成离线拼音索引。各组件许可见输入法源码的 assets 目录。
 - 其他组件的作者、许可及使用说明见各自的源码包。本项目独立维护，与上游作者无隶属关系。
