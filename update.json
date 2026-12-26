@@ -8,16 +8,16 @@
   "publisher": "MapleTV",
   "via": "maple",
   "info": "管理和更新 Maple 系列应用。",
-  "version": "1.4.5",
-  "code": 13,
+  "version": "1.4.6",
+  "code": 14,
   "minSdk": 30,
-  "size": 3960069,
+  "size": 4025755,
   "abi": "universal",
-  "sha": "17755ce545abe2579575481f82c3dcbecb626cc4994dcfef07e8917cbc11fabc",
+  "sha": "51aef6f61cc3986775f81dee6e1a5cde9cc88f93e1029c9f768d290cbb93d47a",
   "cert": "9c9ed7f65db3745a8ac61d5929cedc338ac02b0159d55189b8abe93637c60b29",
-  "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.0/MapleStore.apk",
-  "notes": "统一为七款 Maple 应用检查新版本，每天共享一次检查结果。支持稍后提醒或跳过本版，安装仍由你确认。",
-  "tag": "v1.4.0",
+  "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.1/MapleStore.apk",
+  "notes": "新增可在线同步的精选目录，以后上架新应用无需升级商店。搜索「红果」即可安装非官方 hongguoTV。部分 GitHub 下载在直连失败后自动尝试备用线路。",
+  "tag": "v1.4.1",
   "apps": [
     {
       "pkg": "com.phlox.tvwebbrowser.maple",
@@ -36,7 +36,7 @@
       "abi": "universal",
       "sha": "4dd3c427fae9df45d677b1d22ba387a33ff23fee16b5a600b6f15aefab13bb6e",
       "cert": "bd55b366db9454586c7b4faa17b6e296379f2a3607d16f85b828cdb392e8db0c",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.0/MapleBro.apk",
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.1/MapleBro.apk",
       "notes": "新增由 Maple Store 统一检查的版本提醒。下载前可查看更新内容，也可以稍后提醒或跳过本版。"
     },
     {
@@ -56,7 +56,7 @@
       "abi": "universal",
       "sha": "3affb0afdca9c6323f71707efafb05c7e19543404584157f8dc05b442bfe43b1",
       "cert": "a8bf14f5dd1d2d944e893a652f4020a2817c570cd141829f67eba06f60dcd751",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.0/MapleFiles.apk",
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.1/MapleFiles.apk",
       "notes": "新增版本提醒。文件管理器打开后在后台读取商店的检查结果，支持稍后提醒和跳过版本。"
     },
     {
@@ -76,7 +76,7 @@
       "abi": "armeabi-v7a",
       "sha": "39d900dcab619c016714638919342376b81252f2a47998878c13ac6bea1c0b8b",
       "cert": "85406cb95bb47027d2dea4160e66d6441cc0002f65530ce938a265ddbc6e5a4f",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.0/MapleCast.apk",
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.1/MapleCast.apk",
       "notes": "新增版本提醒。在投屏主页查看可用更新，正在接收画面时不会弹窗。"
     },
     {
@@ -96,7 +96,7 @@
       "abi": "armeabi-v7a",
       "sha": "ba2decc981839d2863b55d89f783c03edbac1bdf10bd6ed3803a7fb70698d568",
       "cert": "adffb389cd54554fe4f3664fba0cd76d260f6442ce8f23e025f1878d0e03bc39",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.0/MaplePlayer.apk",
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.1/MaplePlayer.apk",
       "notes": "新增版本提醒。只在播放器主页提示更新，播放影片时不会弹窗。"
     },
     {
@@ -116,7 +116,7 @@
       "abi": "universal",
       "sha": "0915f4219a8de541fe3aa9a2e5b9be09ac558b2d5d5bd8c95532c45d73a60f78",
       "cert": "05021280fee4a9c8ce77ba9932d901875a2f780e2651b9bdc391536c4540dcc1",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.0/MapleLive.apk",
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.1/MapleLive.apk",
       "notes": "新增版本提醒。只在直播主页提示更新，观看频道和切台时不会弹窗。"
     },
     {
@@ -129,15 +129,15 @@
       "publisher": "MapleTV",
       "via": "maple",
       "info": "管理和更新 Maple 系列应用。",
-      "version": "1.4.5",
-      "code": 13,
+      "version": "1.4.6",
+      "code": 14,
       "minSdk": 30,
-      "size": 3960069,
+      "size": 4025755,
       "abi": "universal",
-      "sha": "17755ce545abe2579575481f82c3dcbecb626cc4994dcfef07e8917cbc11fabc",
+      "sha": "51aef6f61cc3986775f81dee6e1a5cde9cc88f93e1029c9f768d290cbb93d47a",
       "cert": "9c9ed7f65db3745a8ac61d5929cedc338ac02b0159d55189b8abe93637c60b29",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.0/MapleStore.apk",
-      "notes": "统一为七款 Maple 应用检查新版本，每天共享一次检查结果。支持稍后提醒或跳过本版，安装仍由你确认。"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.1/MapleStore.apk",
+      "notes": "新增可在线同步的精选目录，以后上架新应用无需升级商店。搜索「红果」即可安装非官方 hongguoTV。部分 GitHub 下载在直连失败后自动尝试备用线路。"
     }
   ],
   "additionalApps": [
@@ -158,7 +158,7 @@
       "abi": "universal",
       "sha": "625794738271f17373764d9419a57db31b6a54174350fa31362b400f46451400",
       "cert": "39017e01f477c390957609b558c1188bdabf2e355853160a53489b8d5b94eef2",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.0/MapleKeys.apk",
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.4.1/MapleKeys.apk",
       "notes": "新增版本提醒。只在输入法设置页检查，打字和扫码输入时不会唤醒商店。"
     }
   ],
