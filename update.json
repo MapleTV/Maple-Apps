@@ -15,8 +15,8 @@
   "abi": "universal",
   "sha": "0a5d5e486ddb25c4114e81ba9efbe1f49f00abb340df38a78beee3e3900c0ec1",
   "cert": "9c9ed7f65db3745a8ac61d5929cedc338ac02b0159d55189b8abe93637c60b29",
-  "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.2.2/MapleStore.apk",
-  "tag": "v1.2.2",
+  "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.3.0/MapleStore.apk",
+  "tag": "v1.3.0",
   "apps": [
     {
       "pkg": "com.phlox.tvwebbrowser.maple",
@@ -35,7 +35,7 @@
       "abi": "universal",
       "sha": "a504e748d3cb06bcf88ca529bad9ee8008669a983c32f4a8abddc20c2e30c645",
       "cert": "bd55b366db9454586c7b4faa17b6e296379f2a3607d16f85b828cdb392e8db0c",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.2.2/MapleBro.apk"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.3.0/MapleBro.apk"
     },
     {
       "pkg": "cn.maple.files",
@@ -54,7 +54,7 @@
       "abi": "universal",
       "sha": "cc22bf2418b5c3bf85e97495b8f66c8cbf0fd2180ffceae9d0061ac26c50b462",
       "cert": "a8bf14f5dd1d2d944e893a652f4020a2817c570cd141829f67eba06f60dcd751",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.2.2/MapleFiles.apk"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.3.0/MapleFiles.apk"
     },
     {
       "pkg": "cn.maple.cast",
@@ -73,7 +73,7 @@
       "abi": "armeabi-v7a",
       "sha": "7b10275446a179576d7ea775def46061bcf58778b8d6c7015e2846094b27cc24",
       "cert": "85406cb95bb47027d2dea4160e66d6441cc0002f65530ce938a265ddbc6e5a4f",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.2.2/MapleCast.apk"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.3.0/MapleCast.apk"
     },
     {
       "pkg": "cn.maple.player",
@@ -92,7 +92,7 @@
       "abi": "armeabi-v7a",
       "sha": "365b21a643b5d7710c797a3898ac3161c0f2300055e0c3a99de0b8b14d73f7a2",
       "cert": "adffb389cd54554fe4f3664fba0cd76d260f6442ce8f23e025f1878d0e03bc39",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.2.2/MaplePlayer.apk"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.3.0/MaplePlayer.apk"
     },
     {
       "pkg": "cn.maple.live",
@@ -104,14 +104,14 @@
       "publisher": "MapleTV",
       "via": "maple",
       "info": "频道订阅、节目单、电视选台及自动换线。",
-      "version": "2.3.3",
-      "code": 37,
+      "version": "2.4.0",
+      "code": 38,
       "minSdk": 26,
-      "size": 7895774,
+      "size": 18974797,
       "abi": "universal",
-      "sha": "0d37be6b02942001d7ac299b9b900351724a019da63c7e925504f0aa23f18c5f",
+      "sha": "123ec135f7e0ede4d06211cfa90c842d49f8f7fcdaccbb6c50038e7e4e4d10c1",
       "cert": "05021280fee4a9c8ce77ba9932d901875a2f780e2651b9bdc391536c4540dcc1",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.2.2/MapleLive.apk"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.3.0/MapleLive.apk"
     },
     {
       "pkg": "cn.maple.store",
@@ -130,7 +130,7 @@
       "abi": "universal",
       "sha": "0a5d5e486ddb25c4114e81ba9efbe1f49f00abb340df38a78beee3e3900c0ec1",
       "cert": "9c9ed7f65db3745a8ac61d5929cedc338ac02b0159d55189b8abe93637c60b29",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.2.2/MapleStore.apk"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.3.0/MapleStore.apk"
     }
   ],
   "additionalApps": [
@@ -151,7 +151,7 @@
       "abi": "universal",
       "sha": "ce4d01ca7a4dac9d71949d643bb8b5221775f5e2c5fa23710333e272777aac3c",
       "cert": "39017e01f477c390957609b558c1188bdabf2e355853160a53489b8d5b94eef2",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.2.2/MapleKeys.apk"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.3.0/MapleKeys.apk"
     }
   ],
   "schema": 1
