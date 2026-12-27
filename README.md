@@ -7,12 +7,15 @@
 | 应用 | Android 最低版本 | 安装包 | 对应源码 |
 | --- | --- | --- | --- |
 | Maple Store · 应用商店 | 11 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleStore.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleStore-source.zip) |
+| 清悦Music · 音乐 | 8.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleMusic.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleMusic-source.zip) |
 | Maple Keys · 输入法 | 8.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleKeys.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleKeys-source.zip) |
 | Maple Bro · 浏览器 | 7.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleBro.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleBro-source.zip) |
 | Maple Files · 文件管理器 | 11 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleFiles.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleFiles-source.zip) |
 | Maple Cast · 投屏 | 6.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleCast.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleCast-source.zip) |
 | Maple Player · 视频播放器 | 7.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MaplePlayer.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MaplePlayer-source.zip) |
 | Maple Live · 电视直播 | 8.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleLive.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleLive-source.zip) |
+
+清悦Music 支持本地曲库和连续单曲推荐。请先将 Maple Store 升级至 1.5.8 或以上，重新打开商店并检查全部更新，搜索「清悦」。音乐应用的安装包不含歌曲或第三方音源合集。可选订阅会在用户确认后从原作者仓库联网获取并运行第三方脚本，再按需检查更新。
 
 Maple Keys 支持离线拼音和手机扫码。旧版商店请先升级到 1.4.3 或以上。初次使用请在系统设置中启用 Maple Keys 并选为默认输入法。只在可信局域网内扫码，避免发送敏感信息。
 
@@ -27,4 +30,5 @@ Maple Keys 支持离线拼音和手机扫码。旧版商店请先升级到 1.4.3
 - Maple Player 基于 [Just (Video) Player v0.220](https://github.com/moneytoo/Player/tree/v0.220)，解码库构建说明在源码的 app/libs 目录。
 - Maple Live 含改编自 [mytv-android](https://github.com/mytv-android/mytv-android/tree/49f4232e961f316240721b34180ce2906017c571) 的代码，按 GNU AGPL v3 发布。台标出处见该应用源码说明。
 - Maple Keys 参考 [TVKeyboard](https://github.com/Leisurelybear/TVKeyboard) 的操作流程，采用 ZXing Core 生成二维码，使用 jieba 词频与 pypinyin 生成离线拼音索引。各组件许可见输入法源码的 assets 目录。
+- 清悦Music 基于 [Walkman TV](https://github.com/SincereXing/walkman-tv/tree/dc187d3f93c4a9d427d7699fac6ea0bc4046564f) 开发，采用 Apache 2.0 许可。订阅选项连接 [pdone/lx-music-source](https://github.com/pdone/lx-music-source)，该第三方项目独立维护。
 - 其他组件的作者、许可及使用说明见各自的源码包。本项目独立维护，与上游作者无隶属关系。
