@@ -8,16 +8,16 @@
   "publisher": "MapleTV",
   "via": "maple",
   "info": "管理和更新 Maple 系列应用。",
-  "version": "1.5.8",
-  "code": 23,
+  "version": "1.6.0",
+  "code": 24,
   "minSdk": 30,
-  "size": 4058579,
+  "size": 4062675,
   "abi": "universal",
-  "sha": "ae494dd96b8a8e3bf0b749a0c8be31ab8573d83e18da57a52b30dc51428127b0",
+  "sha": "cc50e51bd0ae1d4d4d837e77a2af324fa04a5016bc03868866477ec8aa136d54",
   "cert": "9c9ed7f65db3745a8ac61d5929cedc338ac02b0159d55189b8abe93637c60b29",
-  "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.5.0/MapleStore.apk",
-  "notes": "更新首页、分类、热门榜单和设置面板，改善遥控器焦点及翻页。升级后重新打开商店，检查全部更新即可搜索和安装清悦Music。",
-  "tag": "v1.5.0",
+  "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.6.0/MapleStore.apk",
+  "notes": "安装前重新检查最新版，可跨多个版本直接更新。支持 Gitee 和 GitHub 双渠道，校验清单签名、应用签名与文件完整性。首次打开即可搜索清悦Music。",
+  "tag": "v1.6.0",
   "apps": [
     {
       "pkg": "com.phlox.tvwebbrowser.maple",
@@ -36,8 +36,8 @@
       "abi": "universal",
       "sha": "e88e04d5f44dd03747bd2acda97031ef7f1e39c1b1169335e05ee6a626973f56",
       "cert": "bd55b366db9454586c7b4faa17b6e296379f2a3607d16f85b828cdb392e8db0c",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.5.0/MapleBro.apk",
-      "notes": "精简浏览器主页底部的遥控器提示，调整内容布局。"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.6.0/MapleBro.apk",
+      "notes": "适配电视遥控器操作的浏览器主页。已安装 3.2.4 的设备无需重复更新。"
     },
     {
       "pkg": "cn.maple.files",
@@ -56,8 +56,8 @@
       "abi": "universal",
       "sha": "e5638109fba4a3ade3442a2e3f9d00c70222eac8ec97d5a02d44fb2278dd8406",
       "cert": "a8bf14f5dd1d2d944e893a652f4020a2817c570cd141829f67eba06f60dcd751",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.5.0/MapleFiles.apk",
-      "notes": "更新文件浏览布局、图标与焦点效果，精简底部按键提示。"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.6.0/MapleFiles.apk",
+      "notes": "新版文件浏览布局、图标与遥控器焦点效果。已安装 1.1.2 的设备无需重复更新。"
     },
     {
       "pkg": "cn.maple.cast",
@@ -76,7 +76,7 @@
       "abi": "armeabi-v7a",
       "sha": "39d900dcab619c016714638919342376b81252f2a47998878c13ac6bea1c0b8b",
       "cert": "85406cb95bb47027d2dea4160e66d6441cc0002f65530ce938a265ddbc6e5a4f",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.5.0/MapleCast.apk",
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.6.0/MapleCast.apk",
       "notes": "与上一批次的安装包相同，已安装 1.0.3 的设备无需升级。"
     },
     {
@@ -96,8 +96,8 @@
       "abi": "armeabi-v7a",
       "sha": "4aa1c5db9d78d0370dd2385d08e1248a0f5aafedef34682a3880e8791928d94e",
       "cert": "adffb389cd54554fe4f3664fba0cd76d260f6442ce8f23e025f1878d0e03bc39",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.5.0/MaplePlayer.apk",
-      "notes": "更新视频库布局和遥控操作，精简底部提示，增加影片展示空间。"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.6.0/MaplePlayer.apk",
+      "notes": "优化视频库布局与遥控器操作。已安装 1.1.2 的设备无需重复更新。"
     },
     {
       "pkg": "cn.maple.live",
@@ -116,8 +116,8 @@
       "abi": "universal",
       "sha": "5d234c4fed5de94df03e710d85bbfa53d261e25cd506325eddf8d513f295feb7",
       "cert": "05021280fee4a9c8ce77ba9932d901875a2f780e2651b9bdc391536c4540dcc1",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.5.0/MapleLive.apk",
-      "notes": "精简底部按键提示并调整布局，保留频道分类、节目单和自动换线。"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.6.0/MapleLive.apk",
+      "notes": "频道分类、节目单与自动换线。已安装 2.4.3 的设备无需重复更新。"
     },
     {
       "pkg": "cn.maple.store",
@@ -129,15 +129,15 @@
       "publisher": "MapleTV",
       "via": "maple",
       "info": "管理和更新 Maple 系列应用。",
-      "version": "1.5.8",
-      "code": 23,
+      "version": "1.6.0",
+      "code": 24,
       "minSdk": 30,
-      "size": 4058579,
+      "size": 4062675,
       "abi": "universal",
-      "sha": "ae494dd96b8a8e3bf0b749a0c8be31ab8573d83e18da57a52b30dc51428127b0",
+      "sha": "cc50e51bd0ae1d4d4d837e77a2af324fa04a5016bc03868866477ec8aa136d54",
       "cert": "9c9ed7f65db3745a8ac61d5929cedc338ac02b0159d55189b8abe93637c60b29",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.5.0/MapleStore.apk",
-      "notes": "更新首页、分类、热门榜单和设置面板，改善遥控器焦点及翻页。升级后重新打开商店，检查全部更新即可搜索和安装清悦Music。"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.6.0/MapleStore.apk",
+      "notes": "安装前重新检查最新版，可跨多个版本直接更新。支持 Gitee 和 GitHub 双渠道，校验清单签名、应用签名与文件完整性。首次打开即可搜索清悦Music。"
     }
   ],
   "additionalApps": [
@@ -158,8 +158,8 @@
       "abi": "universal",
       "sha": "043a36e5a8249b98aac14c07d6f7d08904db86f5feeee437092fed1ae7d55ace",
       "cert": "39017e01f477c390957609b558c1188bdabf2e355853160a53489b8d5b94eef2",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.5.0/MapleKeys.apk",
-      "notes": "精简底部操作提示，保留遥控器拼音和手机扫码输入。"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.6.0/MapleKeys.apk",
+      "notes": "支持遥控器拼音和手机扫码输入。已安装 1.3.5 的设备无需重复更新。"
     },
     {
       "pkg": "cn.maple.music",
@@ -171,16 +171,22 @@
       "publisher": "MapleTV",
       "via": "maple",
       "info": "为电视设计的音乐播放器，支持连续单曲推荐、逐字歌词和本地曲库。",
-      "version": "1.2.7",
-      "code": 10,
+      "version": "1.3.3",
+      "code": 16,
       "minSdk": 26,
-      "size": 21461053,
+      "size": 21526589,
       "abi": "universal",
-      "sha": "35b444400d26546a2df6163af64daf249253026d3d55f22b5dda2dcad510426c",
+      "sha": "2bffcf2eaa317040af3cdeaac9ea227ae8e4121a0e7ef958e879378db1223c41",
       "cert": "f42fb3660c2b7b4f7d2a9e187e2d1147c965dd408bfd278a154f2e4d52b8a98e",
-      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.5.0/MapleMusic.apk",
-      "notes": "清悦Music 首次上架。支持本地曲库、连续单曲推荐、专辑特写及逐字歌词。第三方订阅需单独确认并联网启用。"
+      "url": "https://github.com/MapleTV/Maple-Apps/releases/download/v1.6.0/MapleMusic.apk",
+      "notes": "首页可切换四种律动效果，播放页新增黑胶唱机、唱片封套和专辑特写三种样式。优化歌词高亮、切歌动画、播放队列、歌单和搜索。"
     }
   ],
-  "schema": 1
+  "schema": 1,
+  "kind": "maple-release",
+  "revision": 100060000,
+  "signed": {
+    "payload": "eyJwa2ciOiJjbi5tYXBsZS5zdG9yZSIsIm5hbWUiOiJNYXBsZSBTdG9yZSIsImVkaXRpb24iOiLlupTnlKjllYblupciLCJrZXl3b3JkcyI6Inl5c2Qg5bqU55So5ZWG5bqXIE1hcGxlU3RvcmUiLCJjYXRlZ29yeSI6IuWunueUqOeUn+a0uyIsInJlcG8iOiJHaXRIdWIgUmVsZWFzZXMiLCJwdWJsaXNoZXIiOiJNYXBsZVRWIiwidmlhIjoibWFwbGUiLCJpbmZvIjoi566h55CG5ZKM5pu05pawIE1hcGxlIOezu+WIl+W6lOeUqOOAgiIsInZlcnNpb24iOiIxLjYuMCIsImNvZGUiOjI0LCJtaW5TZGsiOjMwLCJzaXplIjo0MDYyNjc1LCJhYmkiOiJ1bml2ZXJzYWwiLCJzaGEiOiJjYzUwZTUxYmQwYWUxZDRkNGQ4MzdlNzdhMmFmMzI0ZmEwNGE1MDE2YmMwMzg2ODg2NjQ3N2VjOGFhMTM2ZDU0IiwiY2VydCI6IjljOWVkN2Y2NWRiMzc0NWE4YWM2MWQ1OTI5Y2VkYzMzOGFjMDJiMDE1OWQ1NTE4OWI4YWJlOTM2MzdjNjBiMjkiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vTWFwbGVUVi9NYXBsZS1BcHBzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjYuMC9NYXBsZVN0b3JlLmFwayIsIm5vdGVzIjoi5a6J6KOF5YmN6YeN5paw5qOA5p+l5pyA5paw54mI77yM5Y+v6Leo5aSa5Liq54mI5pys55u05o6l5pu05paw44CC5pSv5oyBIEdpdGVlIOWSjCBHaXRIdWIg5Y+M5rig6YGT77yM5qCh6aqM5riF5Y2V562+5ZCN44CB5bqU55So562+5ZCN5LiO5paH5Lu25a6M5pW05oCn44CC6aaW5qyh5omT5byA5Y2z5Y+v5pCc57Si5riF5oKmTXVzaWPjgIIiLCJ0YWciOiJ2MS42LjAiLCJhcHBzIjpbeyJwa2ciOiJjb20ucGhsb3gudHZ3ZWJicm93c2VyLm1hcGxlIiwibmFtZSI6Ik1hcGxlIEJybyIsImVkaXRpb24iOiLmtY/op4jlmagiLCJrZXl3b3JkcyI6ImxscSDmtY/op4jlmaggTWFwbGVCcm8iLCJjYXRlZ29yeSI6IuWunueUqOeUn+a0uyIsInJlcG8iOiJHaXRIdWIgUmVsZWFzZXMiLCJwdWJsaXNoZXIiOiJNYXBsZVRWIiwidmlhIjoibWFwbGUiLCJpbmZvIjoi6YCC6YWN6YGl5o6n5Zmo5ZKM55S16KeG5aSn5bGP55qE572R6aG15rWP6KeI5Zmo44CCIiwidmVyc2lvbiI6IjMuMi40IiwiY29kZSI6OTQsIm1pblNkayI6MjQsInNpemUiOjM4NDk3NDUsImFiaSI6InVuaXZlcnNhbCIsInNoYSI6ImU4OGUwNGQ1ZjQ0ZGQwMzc0N2JkMmFjZGE5NzAzMWVmN2YxZTM5YzFiMTE2OTMzNWUwNWVlNmE2MjY5NzNmNTYiLCJjZXJ0IjoiYmQ1NWIzNjZkYjk0NTQ1ODZjN2I0ZmFhMTdiNmUyOTYzNzlmMmEzNjA3ZDE2Zjg1YjgyOGNkYjM5MmU4ZGIwYyIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9NYXBsZVRWL01hcGxlLUFwcHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuNi4wL01hcGxlQnJvLmFwayIsIm5vdGVzIjoi6YCC6YWN55S16KeG6YGl5o6n5Zmo5pON5L2c55qE5rWP6KeI5Zmo5Li76aG144CC5bey5a6J6KOFIDMuMi40IOeahOiuvuWkh+aXoOmcgOmHjeWkjeabtOaWsOOAgiJ9LHsicGtnIjoiY24ubWFwbGUuZmlsZXMiLCJuYW1lIjoiTWFwbGUgRmlsZXMiLCJlZGl0aW9uIjoi5paH5Lu2566h55CG5ZmoIiwia2V5d29yZHMiOiJ3amdscSDmlofku7bnrqHnkIblmaggTWFwbGVGaWxlcyIsImNhdGVnb3J5Ijoi5a6e55So55Sf5rS7IiwicmVwbyI6IkdpdEh1YiBSZWxlYXNlcyIsInB1Ymxpc2hlciI6Ik1hcGxlVFYiLCJ2aWEiOiJtYXBsZSIsImluZm8iOiLnrqHnkIbmnKzlnLDmlofku7bjgIHnp7vliqjlrZjlgqjlkozlm57mlLbnq5njgIIiLCJ2ZXJzaW9uIjoiMS4xLjIiLCJjb2RlIjo3LCJtaW5TZGsiOjMwLCJzaXplIjoyOTAxNDI2LCJhYmkiOiJ1bml2ZXJzYWwiLCJzaGEiOiJlNTYzODEwOWZiYTRhM2FkZTM0NDJhMmUzZjlkMDBjNzAyMjJlYWM4ZWM5N2Q1YTAyZDQ0ZmIyMjc4ZGQ4NDA2IiwiY2VydCI6ImE4YmYxNGY1ZGQxZDJkOTQ0ZTg5M2E2NTJmNDAyMGEyODE3YzU3MGNkMTQxODI5ZjY3ZWJhMDZmNjBkY2Q3NTEiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vTWFwbGVUVi9NYXBsZS1BcHBzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjYuMC9NYXBsZUZpbGVzLmFwayIsIm5vdGVzIjoi5paw54mI5paH5Lu25rWP6KeI5biD5bGA44CB5Zu+5qCH5LiO6YGl5o6n5Zmo54Sm54K55pWI5p6c44CC5bey5a6J6KOFIDEuMS4yIOeahOiuvuWkh+aXoOmcgOmHjeWkjeabtOaWsOOAgiJ9LHsicGtnIjoiY24ubWFwbGUuY2FzdCIsIm5hbWUiOiJNYXBsZSBDYXN0IiwiZWRpdGlvbiI6IuaKleWxjyIsImtleXdvcmRzIjoidHAg5oqV5bGPIE1hcGxlQ2FzdCIsImNhdGVnb3J5Ijoi572R55uY5oqV5bGPIiwicmVwbyI6IkdpdEh1YiBSZWxlYXNlcyIsInB1Ymxpc2hlciI6Ik1hcGxlVFYiLCJ2aWEiOiJtYXBsZSIsImluZm8iOiLlsIbmlK/mjIHnmoTnp7vliqjorr7lpIfnlLvpnaLmipXliLDnlLXop4bjgIIiLCJ2ZXJzaW9uIjoiMS4wLjMiLCJjb2RlIjo0LCJtaW5TZGsiOjIzLCJzaXplIjoxOTI2NTI5OCwiYWJpIjoiYXJtZWFiaS12N2EiLCJzaGEiOiIzOWQ5MDBkY2FiNjE5YzAxNjcxNDYzODkxOTM0MjM3NmI4MTI1MmYyYTQ3OTk4ODc4YzEzYWM2YmVhMWMwYjhiIiwiY2VydCI6Ijg1NDA2Y2I5NWJiNDcwMjdkMmRlYTQxNjBlNjZkNjQ0MWNjMDAwMmY2NTUzMGNlOTM4YTI2NWRkYmM2ZTVhNGYiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vTWFwbGVUVi9NYXBsZS1BcHBzL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjYuMC9NYXBsZUNhc3QuYXBrIiwibm90ZXMiOiLkuI7kuIrkuIDmibnmrKHnmoTlronoo4XljIXnm7jlkIzvvIzlt7Llronoo4UgMS4wLjMg55qE6K6+5aSH5peg6ZyA5Y2H57qn44CCIn0seyJwa2ciOiJjbi5tYXBsZS5wbGF5ZXIiLCJuYW1lIjoiTWFwbGUgUGxheWVyIiwiZWRpdGlvbiI6IuinhumikeaSreaUvuWZqCIsImtleXdvcmRzIjoic3BiZnEg6KeG6aKR5pKt5pS+5ZmoIE1hcGxlUGxheWVyIiwiY2F0ZWdvcnkiOiLlrrbluq3lvbHpn7MiLCJyZXBvIjoiR2l0SHViIFJlbGVhc2VzIiwicHVibGlzaGVyIjoiTWFwbGVUViIsInZpYSI6Im1hcGxlIiwiaW5mbyI6IuaSreaUvuinhumike+8jOmAieaLqemfs+i9qOWSjOWtl+W5leOAgiIsInZlcnNpb24iOiIxLjEuMiIsImNvZGUiOjcsIm1pblNkayI6MjQsInNpemUiOjE5MDY3NDkxLCJhYmkiOiJhcm1lYWJpLXY3YSIsInNoYSI6IjRhYTFjNWRiOWQ3OGQwMzcwZGQyMzg1ZDA4ZTEyNDhhMGY1YWFmZWRlZjM0NjgyYTM4ODBlODc5MTkyOGQ5NGUiLCJjZXJ0IjoiYWRmZmIzODljZDU0NTU0ZmU0ZjM2NjRmYmEwY2Q3NmQyNjBmNjQ0MmNlOGYyM2UwMjVmMTg3OGQwZTAzYmMzOSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9NYXBsZVRWL01hcGxlLUFwcHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuNi4wL01hcGxlUGxheWVyLmFwayIsIm5vdGVzIjoi5LyY5YyW6KeG6aKR5bqT5biD5bGA5LiO6YGl5o6n5Zmo5pON5L2c44CC5bey5a6J6KOFIDEuMS4yIOeahOiuvuWkh+aXoOmcgOmHjeWkjeabtOaWsOOAgiJ9LHsicGtnIjoiY24ubWFwbGUubGl2ZSIsIm5hbWUiOiJNYXBsZSBMaXZlIiwiZWRpdGlvbiI6IueUteinhuebtOaSrSIsImtleXdvcmRzIjoiZHN6YiDnlLXop4bnm7Tmkq0gTWFwbGVMaXZlIiwiY2F0ZWdvcnkiOiLnlLXop4bop4blkKwiLCJyZXBvIjoiR2l0SHViIFJlbGVhc2VzIiwicHVibGlzaGVyIjoiTWFwbGVUViIsInZpYSI6Im1hcGxlIiwiaW5mbyI6IumikemBk+iuoumYheOAgeiKguebruWNleOAgeeUteinhumAieWPsOWPiuiHquWKqOaNoue6v+OAgiIsInZlcnNpb24iOiIyLjQuMyIsImNvZGUiOjQxLCJtaW5TZGsiOjI2LCJzaXplIjoxODk4Mjk4OSwiYWJpIjoidW5pdmVyc2FsIiwic2hhIjoiNWQyMzRjNGZlZDVkZTk0ZGYwM2U3MTBkODViYmZhNTNkMjYxZTI1Y2Q1MDYzMjVlZGRmOGQ1MTNmMjk1ZmViNyIsImNlcnQiOiIwNTAyMTI4MGZlZTRhOWM4Y2U3N2JhOTkzMmQ5MDE4NzVhMmY3ODBlMjY1MWI5YmRjMzkxNTM2YzQ1NDBkY2MxIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL01hcGxlVFYvTWFwbGUtQXBwcy9yZWxlYXNlcy9kb3dubG9hZC92MS42LjAvTWFwbGVMaXZlLmFwayIsIm5vdGVzIjoi6aKR6YGT5YiG57G744CB6IqC55uu5Y2V5LiO6Ieq5Yqo5o2i57q/44CC5bey5a6J6KOFIDIuNC4zIOeahOiuvuWkh+aXoOmcgOmHjeWkjeabtOaWsOOAgiJ9LHsicGtnIjoiY24ubWFwbGUuc3RvcmUiLCJuYW1lIjoiTWFwbGUgU3RvcmUiLCJlZGl0aW9uIjoi5bqU55So5ZWG5bqXIiwia2V5d29yZHMiOiJ5eXNkIOW6lOeUqOWVhuW6lyBNYXBsZVN0b3JlIiwiY2F0ZWdvcnkiOiLlrp7nlKjnlJ/mtLsiLCJyZXBvIjoiR2l0SHViIFJlbGVhc2VzIiwicHVibGlzaGVyIjoiTWFwbGVUViIsInZpYSI6Im1hcGxlIiwiaW5mbyI6IueuoeeQhuWSjOabtOaWsCBNYXBsZSDns7vliJflupTnlKjjgIIiLCJ2ZXJzaW9uIjoiMS42LjAiLCJjb2RlIjoyNCwibWluU2RrIjozMCwic2l6ZSI6NDA2MjY3NSwiYWJpIjoidW5pdmVyc2FsIiwic2hhIjoiY2M1MGU1MWJkMGFlMWQ0ZDRkODM3ZTc3YTJhZjMyNGZhMDRhNTAxNmJjMDM4Njg4NjY0NzdlYzhhYTEzNmQ1NCIsImNlcnQiOiI5YzllZDdmNjVkYjM3NDVhOGFjNjFkNTkyOWNlZGMzMzhhYzAyYjAxNTlkNTUxODliOGFiZTkzNjM3YzYwYjI5IiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL01hcGxlVFYvTWFwbGUtQXBwcy9yZWxlYXNlcy9kb3dubG9hZC92MS42LjAvTWFwbGVTdG9yZS5hcGsiLCJub3RlcyI6IuWuieijheWJjemHjeaWsOajgOafpeacgOaWsOeJiO+8jOWPr+i3qOWkmuS4queJiOacrOebtOaOpeabtOaWsOOAguaUr+aMgSBHaXRlZSDlkowgR2l0SHViIOWPjOa4oOmBk++8jOagoemqjOa4heWNleetvuWQjeOAgeW6lOeUqOetvuWQjeS4juaWh+S7tuWujOaVtOaAp+OAgummluasoeaJk+W8gOWNs+WPr+aQnOe0oua4heaCpk11c2lj44CCIn1dLCJhZGRpdGlvbmFsQXBwcyI6W3sicGtnIjoiY24ucWlhb2tleS50diIsIm5hbWUiOiJNYXBsZSBLZXlzIiwiZWRpdGlvbiI6Iui+k+WFpeazlSIsImtleXdvcmRzIjoic3JmIHBpbnlpbiDovpPlhaXms5UgTWFwbGVLZXlzIiwiY2F0ZWdvcnkiOiLlrp7nlKjnlJ/mtLsiLCJyZXBvIjoiR2l0SHViIFJlbGVhc2VzIiwicHVibGlzaGVyIjoiTWFwbGVUViIsInZpYSI6Im1hcGxlIiwiaW5mbyI6IueUteinhumBpeaOp+WZqOaLvOmfs+i+k+WFpe+8jOWQjOS4gOWxgOWfn+e9keWGheS5n+WPr+eUqOaJi+acuuaJq+eggei+k+WFpeOAgiIsInZlcnNpb24iOiIxLjMuNSIsImNvZGUiOjksIm1pblNkayI6MjYsInNpemUiOjMxODM1MTQsImFiaSI6InVuaXZlcnNhbCIsInNoYSI6IjA0M2EzNmU1YTgyNDliOThhYWMxNGMwN2Q2ZjdkMDg5MDRkYjg2ZjVmZWVlZTQzNzA5MmZlZDFhZTdkNTVhY2UiLCJjZXJ0IjoiMzkwMTdlMDFmNDc3YzM5MDk1NzYwOWI1NThjMTE4OGJkYWJmMmUzNTU4NTMxNjBhNTM0ODliOGQ1Yjk0ZWVmMiIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9NYXBsZVRWL01hcGxlLUFwcHMvcmVsZWFzZXMvZG93bmxvYWQvdjEuNi4wL01hcGxlS2V5cy5hcGsiLCJub3RlcyI6IuaUr+aMgemBpeaOp+WZqOaLvOmfs+WSjOaJi+acuuaJq+eggei+k+WFpeOAguW3suWuieijhSAxLjMuNSDnmoTorr7lpIfml6DpnIDph43lpI3mm7TmlrDjgIIifSx7InBrZyI6ImNuLm1hcGxlLm11c2ljIiwibmFtZSI6Iua4heaCpk11c2ljIiwiZWRpdGlvbiI6Iumfs+S5kCIsImtleXdvcmRzIjoi5riF5oKmIOa4heaCpumfs+S5kCBxaW5neXVlIHF5IOatjOabsiDmkq3mlL7lmaggeXkg6Z+z5LmQIE1hcGxlTXVzaWMiLCJjYXRlZ29yeSI6Iumfs+S5kEvmrYwiLCJyZXBvIjoiR2l0SHViIFJlbGVhc2VzIiwicHVibGlzaGVyIjoiTWFwbGVUViIsInZpYSI6Im1hcGxlIiwiaW5mbyI6IuS4uueUteinhuiuvuiuoeeahOmfs+S5kOaSreaUvuWZqO+8jOaUr+aMgei/nue7reWNleabsuaOqOiNkOOAgemAkOWtl+atjOivjeWSjOacrOWcsOabsuW6k+OAgiIsInZlcnNpb24iOiIxLjMuMyIsImNvZGUiOjE2LCJtaW5TZGsiOjI2LCJzaXplIjoyMTUyNjU4OSwiYWJpIjoidW5pdmVyc2FsIiwic2hhIjoiMmJmZmNmMmVhYTMxNzA0MGFmM2NkZWFhYzllYTIyN2FlOGU0MTIxYTBlN2VmOTU4ZTg3OTM3OGRiMTIyM2M0MSIsImNlcnQiOiJmNDJmYjM2NjBjMmI3YjRmN2QyYTllMTg3ZTJkMTE0N2M5NjVkZDQwOGJmZDI3OGExNTRmMmU0ZDUyYjhhOThlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL01hcGxlVFYvTWFwbGUtQXBwcy9yZWxlYXNlcy9kb3dubG9hZC92MS42LjAvTWFwbGVNdXNpYy5hcGsiLCJub3RlcyI6IummlumhteWPr+WIh+aNouWbm+enjeW+i+WKqOaViOaenO+8jOaSreaUvumhteaWsOWinum7keiDtuWUseacuuOAgeWUseeJh+WwgeWll+WSjOS4k+i+keeJueWGmeS4ieenjeagt+W8j+OAguS8mOWMluatjOivjemrmOS6ruOAgeWIh+atjOWKqOeUu+OAgeaSreaUvumYn+WIl+OAgeatjOWNleWSjOaQnOe0ouOAgiJ9XSwic2NoZW1hIjoxLCJraW5kIjoibWFwbGUtcmVsZWFzZSIsInJldmlzaW9uIjoxMDAwNjAwMDB9",
+    "signature": "fxz6wkUUEvin/+B6P7zS8WBq4D/IDxSsNXUgrJke8fycfVY0vUB9Fx0vMiqPzKM3Cd9D0tjbt7bpXy+OJSvjOwwvAz4UxyRYZNrHx+s3QG8qUd3lgI2NF+7lxhPYlyOlpfNKP73iYKtSPYnd20j388OUUXaLfRxQoX1vhJQ50fm8xv7WEjOfw440X54GXfpOsBJ7Ru4/Qso9kIFiQx8PWIK+s+xW0COxC6M9pejC7QP8AyZHMntO+JxY0fzQa+G5TfHj4laUjI8PtzUW9t/DfLQDZ/0xqbrYb4xM62nPyYAxVCKyz+IYqfpY6WfzrTGHzY/qx5fit5iTPsrsSBTXeg2bxR9S7Ff8KwFo/li/wmy7aORPnw6PDIewaXJtgM52sAiYwMFEZUEZRzE11wlIje1BE0smRiqMnffmXIsD1xB+yxnwEBzzpJjtyFnPna+xensjUE+9fOOFPZu5siUfR7BUN7VD8ZNFhDO4IiKwhSMtaqmmyqYXSuIFmNZiLmK7"
+  }
 }
