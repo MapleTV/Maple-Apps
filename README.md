@@ -2,7 +2,9 @@
 
 [下载应用商店](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleStore.apk) · [全部版本及源码](https://github.com/MapleTV/Maple-Apps/releases) · [更新清单](https://github.com/MapleTV/Maple-Apps/releases/latest/download/update.json) · [SHA-256](https://github.com/MapleTV/Maple-Apps/releases/latest/download/SHA256SUMS.txt)
 
-首次使用请安装 Maple Store。打开「应用商店 → 设置 → Maple 系列更新 → 检查全部更新」，选择应用并按系统提示确认安装。已安装同签名版本可直接升级。打开商店时默认每天检查一次，网络不可用时会保留本地清单。
+国内下载可使用 [Gitee 发行版](https://gitee.com/mapletv/maple-apps/releases) · [Gitee 更新清单](https://gitee.com/mapletv/maple-apps/raw/master/update.json)。两个平台提供相同的安装包、源码和校验值。
+
+首次使用请安装 Maple Store。打开「应用商店 → 设置 → Maple 系列更新 → 检查全部更新」，选择应用并按系统提示确认安装。已安装同签名版本可直接升级。旧版商店请先更新商店本身，再重新打开。Maple Store 1.6.0 起会在安装前核对双平台的签名清单，直接下载最新版完整安装包，优先尝试 Gitee，连接或校验失败时切换 GitHub。打开商店时默认每天检查一次，网络不可用时会保留本地清单。
 
 | 应用 | Android 最低版本 | 安装包 | 对应源码 |
 | --- | --- | --- | --- |
@@ -15,7 +17,7 @@
 | Maple Player · 视频播放器 | 7.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MaplePlayer.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MaplePlayer-source.zip) |
 | Maple Live · 电视直播 | 8.0 | [APK](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleLive.apk) | [源码 ZIP](https://github.com/MapleTV/Maple-Apps/releases/latest/download/MapleLive-source.zip) |
 
-清悦Music 支持本地曲库和连续单曲推荐。请先将 Maple Store 升级至 1.5.8 或以上，重新打开商店并检查全部更新，搜索「清悦」。音乐应用的安装包不含歌曲或第三方音源合集。可选订阅会在用户确认后从原作者仓库联网获取并运行第三方脚本，再按需检查更新。
+清悦Music 支持本地曲库和连续单曲推荐。在 Maple Store 1.6.0 或更高版本中直接搜索「清悦」即可安装。音乐应用的安装包不含歌曲或第三方音源合集。可选订阅会在用户确认后从原作者仓库联网获取并运行第三方脚本，再按需检查更新。
 
 Maple Keys 支持离线拼音和手机扫码。旧版商店请先升级到 1.4.3 或以上。初次使用请在系统设置中启用 Maple Keys 并选为默认输入法。只在可信局域网内扫码，避免发送敏感信息。
 
